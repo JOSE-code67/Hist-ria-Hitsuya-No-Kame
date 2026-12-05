@@ -1,0 +1,18 @@
+:root{
+    --cor-central: rgb(9, 4, 73);
+    --cor-secund: rgb(20, 20, 184);
+    --cor-dest: rgb(48, 59, 202);
+
+}
+nav{
+    background-color: rgb(1, 1, 17);
+}
+p{
+    color: var(--cor-secund);
+}
+footer{
+    background-color: rgb(1, 1, 17);
+}
+body{
+    background-color: var(--cor-central);
+}
