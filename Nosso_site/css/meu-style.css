@@ -16,3 +16,19 @@ footer{
 body{
     background-color: var(--cor-central);
 }
+.card_luz{
+    box-shadow: 0 0 20x var(--cor-dest);
+    transition: 400ms;
+}
+.card_luz:hover{
+    box-shadow:  0 0 30px rgb(83, 92, 221);
+}
+.btn{
+    transition: 400ms;
+
+}
+.btn:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 0 35px rgba(165, 164, 185, 0.75),
+    inset 0 0 35px rgba(165, 164, 185, 0.45);
+}
